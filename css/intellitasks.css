@@ -1,0 +1,47 @@
+/*Estilos para el body*/
+body {
+    font-family: Arial, sans-serif;
+    background: #CBDCEB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/*Estilos para el container*/
+.container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/*Estilos para los encabezados h2*/
+h2 {
+    color: #4a90e2;
+}
+
+/*Estilos para los párrafos*/
+p {
+    color: #555;
+}
+
+/*Estilos para los botones*/
+button {
+    background: #4a90e2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/*Estilos para el hover de los botones*/
+button:hover {
+    background: #357ab8;
+}
+
